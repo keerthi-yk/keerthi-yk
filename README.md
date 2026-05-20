@@ -89,13 +89,6 @@ Built a real-time object detection system designed to assist **blind and visuall
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=keerthi-yk&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=keerthi-yk&layout=compact&theme=tokyonight&hide_border=true" width="38%" />
-</p>
-
 ---
 
 <p align="center">
